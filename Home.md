@@ -6,5 +6,6 @@ Welcome to the ProyectoRedSismos_ITO wiki.
 In the present Wiki, you can acces to the neccesary elements to develop a local seismic monitoring network, that has been developed in the Instituto Tecnológico de Oaxaca, in a master degree program.
 
 Developers
-Hernández-López.Guadalupe
-Silva Cruz Eric Mario
+
+Hernández-López.Guadalupe.
+Silva Cruz Eric Mario.
